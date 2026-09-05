@@ -50,8 +50,6 @@ main{
     text-align: right;
     display: flex;
     flex-flow: column wrap;
-
-    border: 1px dashed black;
 }
 
 #redes-sociais img{
